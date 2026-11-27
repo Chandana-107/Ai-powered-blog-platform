@@ -228,7 +228,6 @@ git --version
 ### 1. Clone the Repository
 
 ```powershell
-cd "C:\Users\chand\OneDrive\Desktop"
 git clone https://github.com/Chandana-107/Ai-powered-blog-platform.git
 cd "Ai-powered-blog-platform"
 ```
@@ -270,7 +269,7 @@ http://localhost:5000/api/health
 Open a second terminal:
 
 ```powershell
-cd "C:\Users\chand\OneDrive\Desktop\AI-Powered Blog Platform\backend\frontend"
+cd "\AI-Powered Blog Platform\backend\frontend"
 npm install
 ```
 
