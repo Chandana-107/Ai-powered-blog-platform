@@ -591,6 +591,4 @@ For comprehensive setup, architecture, API, security, role workflows, and troubl
 
 - [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.md)
 
-## License
 
-Add a license suitable for your intended use before public distribution.
